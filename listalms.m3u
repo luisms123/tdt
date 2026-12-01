@@ -57,7 +57,7 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 tvg-id="Bayres TV"  tvg-name="Bayres TV" tvg-logo="https://i.imgur.com/7afuOiE.png" group-title="CINE",Bayres TV | Argentina
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Best Clasicos" tvg-name="Best Clasicos" tvg-logo="https://i.imgur.com/atlRdIQ.png" group-title="FAMILIARES",Best Clasicos | Costa Rica
+#EXTINF:-1 tvg-id="Best Clasicos" tvg-name="Best Clasicos" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg" group-title="FAMILIARES",Best Clasicos | Costa Rica
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="Bjgtjme" tvg-name="Bjgtjme" tvg-logo="https://i.imgur.com/atlRdIQ.png" group-title="CINE",Bjgtjme | Argentina
@@ -366,6 +366,12 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Locomotion 24/7" tvg-name="Locomotion 24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="JOVENES Y ADULTOS",Locomotion 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 tvg-id="Locomotion 90" tvg-name="Locomotion 90" tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg" group-title="JOVENES Y ADULTOS",Locomotion 90
+https://serenotv.com/canal-locomotion-90.m3u8
+
+#EXTINF:-1 tvg-id="Locomotion 90" tvg-name="Locomotion 90" tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg" group-title="JOVENES Y ADULTOS",Locomotion 2
+https://serenotv.com/canal-locomotion.m3u8
+
 #EXTINF:-1 tvg-id="LocomotionESP" tvg-name="LocomotionESP" tvg-logo="https://i.imgur.com/eq9q8KW.png" group-title="JOVENES Y ADULTOS",LocomotionESP | ND
 https://183.giatvcdn.com/ssh101/ssh101/myevent2025/playlist.m3u8
 
@@ -666,8 +672,11 @@ http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 #EXTINF:-1 tvg-id="Toonami Aftermath West" tvg-name="Toonami Aftermath West" tvg-logo="https://imgur.com/8M9OgHV.png" group-title="JOVENES Y ADULTOS",Toonami Aftermath West| ND
 http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Toonizaki" tvg-name="Toonizaki" tvg-logo="https://i.ibb.co/1G7mYG5D/Hikari-Station.png" group-title="JOVENES Y ADULTOS",Toonizaki | Argentina
-https://183.giatvcdn.com/giatv/giatv-Luchytv/Luchytv/playlist.m3u8
+#EXTINF:-1 tvg-id="Totoro Tv" tvg-name="Totoro Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="JOVENES Y ADULTOS",Totoro Tv | ND
+https://183.giatvcdn.com/ssh101/ssh101/totorohd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Luchi XD" tvg-name="Luchi XD" tvg-logo="https://i.ibb.co/1G7mYG5D/Hikari-Station.png" group-title="JOVENES Y ADULTOS",Luchi XD | Argentina
+https://183.giatvcdn.com/giatv/giatv-luchyxd/Luchyxd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Tropi Xtrema Tv" tvg-name="Tropi Xtrema Tv" tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png" group-title="MUSICA",Tropi Xtrema Tv | Argentina
 https://stmv3.voxtvhd.com.br/tropixtrema/tropixtrema/playlist.m3u8
