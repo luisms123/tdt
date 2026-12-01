@@ -390,6 +390,9 @@ https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 #EXTINF:-1 tvg-id="Los Simpson" tvg-name="Los Simpson" tvg-logo="https://imgur.com/Z6HJvy8.png" group-title="JOVENES Y ADULTOS",Los Simpsons 2 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simplat/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Luchi XD" tvg-name="Luchi XD" tvg-logo="https://i.ibb.co/1G7mYG5D/Hikari-Station.png" group-title="JOVENES Y ADULTOS",Luchi XD | Argentina
+https://183.giatvcdn.com/giatv/giatv-luchyxd/luchyxd/playlist.m3u8
+
 #EXTINF:-1 tvg-id="m2o Tv" tvg-name="m2o Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="MUSICA",m2o Tv | Italia
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 
@@ -674,9 +677,6 @@ http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Totoro Tv" tvg-name="Totoro Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="JOVENES Y ADULTOS",Totoro Tv | ND
 https://183.giatvcdn.com/ssh101/ssh101/totorohd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Luchi XD" tvg-name="Luchi XD" tvg-logo="https://i.ibb.co/1G7mYG5D/Hikari-Station.png" group-title="JOVENES Y ADULTOS",Luchi XD | Argentina
-https://183.giatvcdn.com/giatv/giatv-luchyxd/Luchyxd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Tropi Xtrema Tv" tvg-name="Tropi Xtrema Tv" tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png" group-title="MUSICA",Tropi Xtrema Tv | Argentina
 https://stmv3.voxtvhd.com.br/tropixtrema/tropixtrema/playlist.m3u8
