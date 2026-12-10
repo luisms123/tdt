@@ -4192,9 +4192,6 @@ http://45.186.107.173:8000/play/a01i/index.m3u8
 #EXTINF:-1 tvg-id="Animax TV" tvg-name="Animax TV" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/animax-mediano.png" group-title="TV PREMIUM", Animax TV | Japon
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
 
-#EXTINF:-1 tvg-id="Animax TV" tvg-name="Animax TV" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/animax-mediano.png" group-title="TV PREMIUM", Animax TV op2 | Japon
-https://t.freetv.fun/live/animax-tv.ts
-
 #EXTINF:-1 tvg-id="Baby TV" tvg-name="Baby TV" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/baby_latinoamerica.png" group-title="TV PREMIUM",Baby TV
 http://181.78.12.119:16123/play/ch01
 
@@ -4209,9 +4206,6 @@ http://181.78.12.119:16123/play/ch09
 
 #EXTINF:-1 tvg-id="Clan TVE" tvg-name="Clan TVE" tvg-logo="https://i.ibb.co/p4gTy4Y/Logo-Clan-HD.png" group-title="TV PREMIUM",Clan TVE | Spain
 http://monstertv.live:8080/21205195/56418338/1047762
-
-#EXTINF:-1 tvg-id="Dragon Ball Super" tvg-name="Dragon Ball Super" tvg-logo="https://imgur.com/aXXpP4Q.png" group-title="TV PREMIUM",Dragon Ball Super op2 | ND
-http://stream-cdn-iad3.vaughnsoft.net/play/live_goku_tv_latam.flv
 
 #EXTINF:-1 tvg-id="Etc TV" tvg-name="Etc TV" tvg-logo="https://i.postimg.cc/zBjGz3dQ/Logoetctv.png" group-title="TV PREMIUM",Etc TV | Chile
 http://190.60.39.218:8000/play/a05m
@@ -4254,8 +4248,6 @@ http://186.148.196.100:8000/play/a00c
 http://181.78.12.119:16123/play/ch17
 #EXTINF:-1 group-title="TV PREMIUM",animotion channel
 http://190.60.39.218:8000/play/a03d
-#EXTINF:-1 group-title="TV PREMIUM",animotion channel
-http://45.70.201.81:8000/play/a014
 #EXTINF:-1 group-title="TV PREMIUM",Canal 10 CR
 https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
 #EXTINF:-1 group-title="TV PREMIUM",ComercioTV
